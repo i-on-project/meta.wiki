@@ -3,6 +3,7 @@
 Shared calendar for activities common to all projects, Spring 2020.
 
 - W1 - 24/02
+  - Deliver project _selection_
 - W2 - 2/03
 - W3 - 9/03
 - W4 - 16/03
